@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">يقين</string>
+    <string name="app_version_label">الإصدار 1.0.0</string>
+    <string name="app_tagline">رفيقك الإيماني اليومي</string>
+    <string name="guest_mode_label">المتابعة كضيف</string>
+    <string name="google_sign_in_label">تسجيل الدخول بحساب جوجل</string>
+    <string name="sign_out_label">تسجيل الخروج</string>
+</resources>
